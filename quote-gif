@@ -1,0 +1,8 @@
+#!/bin/zsh
+set -eu
+app="${0:A:h}/拾句.app/Contents/MacOS/QuoteGIF"
+if [[ ! -x "$app" ]]; then
+  printf '未找到拾句应用，请先运行 Scripts/build.sh\n' >&2
+  exit 1
+fi
+exec "$app" --cli "$@"
