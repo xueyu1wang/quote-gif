@@ -1,0 +1,109 @@
+{
+  "python": {
+    "kind": "python",
+    "name": "python-3.14.11-embed-amd64.zip",
+    "url": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-embed-amd64.zip",
+    "bytes": 12663205,
+    "sha256": "52b9775fe08eb7344068fb2ea161482cd78fdccbbe921603271cd60aaaec5964"
+  },
+  "packages": [
+    {
+      "kind": "wheel",
+      "name": "sherpa_onnx-1.12.36-cp314-cp314-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/1b/ee/002494adda04a15eddf03f081e71fe04340b96ddd9be2872c43516e05d06/sherpa_onnx-1.12.36-cp314-cp314-win_amd64.whl",
+      "bytes": 2233888,
+      "sha256": "967a5234eb612fb0a489da13f11c496335b9e2d8c536e0f4ac984156540b073c"
+    },
+    {
+      "kind": "wheel",
+      "name": "sherpa_onnx_core-1.12.36-py3-none-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/50/66/77c87a64042d1e7f092f2b6eeead3ca7165f9009f553746a488571505cc0/sherpa_onnx_core-1.12.36-py3-none-win_amd64.whl",
+      "bytes": 15105429,
+      "sha256": "448a5f89c74f788e244d2e4ad1d3c4ef70f3f21639668e9f9fe13bc67bc00f37"
+    },
+    {
+      "kind": "wheel",
+      "name": "av-18.1.1-cp311-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/a7/7a/0fbac30a189599d32a9cb8439b38b95521c091e041c3736d2a0c947c7f10/av-18.1.1-cp311-abi3-win_amd64.whl",
+      "bytes": 28970805,
+      "sha256": "2f93f859e0705abe2958889ef08699db44a3ff11964e1bbe2a6beb95a680e248"
+    },
+    {
+      "kind": "wheel",
+      "name": "flatbuffers-26.12.11-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e6/7f/bcc7654037a71c703a330be75a85a76b0b548c8d0edbfe092a662d268724/flatbuffers-26.12.11-py3-none-any.whl",
+      "bytes": 30962,
+      "sha256": "d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3"
+    },
+    {
+      "kind": "wheel",
+      "name": "numpy-2.4.6-cp314-cp314-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/df/ac/46de6dda46478f7942f839e094970be2d4a861e005c4b3bf07c92e291a09/numpy-2.4.6-cp314-cp314-win_amd64.whl",
+      "bytes": 12450334,
+      "sha256": "b507f5c4c1d508876d1819b6bf9a49d365b96320b5d4993426b33a23ca4b8261"
+    },
+    {
+      "kind": "wheel",
+      "name": "onnxruntime-1.25.1-cp314-cp314-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/5a/b1/b15db965e6a68bc47ca7eb584de4e6b3d2d2f484d46cc57f715b596f6528/onnxruntime-1.25.1-cp314-cp314-win_amd64.whl",
+      "bytes": 13218513,
+      "sha256": "2affc9d2fd9ab013b9c9637464e649a0cca870d57ae18bfef74180eee65c3369"
+    },
+    {
+      "kind": "wheel",
+      "name": "packaging-26.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+      "bytes": 140049,
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+    },
+    {
+      "kind": "wheel",
+      "name": "pillow-12.3.0-cp314-cp314-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/f1/e0/492879f69d94f91f60fc8cd05ba03650e9520afebb2fb7aa12777d7c7f38/pillow-12.3.0-cp314-cp314-win_amd64.whl",
+      "bytes": 7237707,
+      "sha256": "fdafc9cce40277e0f7a0feabce0ee50dd2fa1800f3b38015e51296b5e814048d"
+    },
+    {
+      "kind": "wheel",
+      "name": "protobuf-7.37.1-cp310-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/42/58/ad17a11e101083565f338e9d21aa31bff4a10a81cbfec25f3dc6153bee11/protobuf-7.37.1-cp310-abi3-win_amd64.whl",
+      "bytes": 473735,
+      "sha256": "95e9203bdda228df098d4edee78602d00d31939189cddebd488e2c3990834cc8"
+    },
+    {
+      "kind": "wheel",
+      "name": "pyside6_essentials-6.10.3-cp39-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/bf/11/7cfcfc74213b8e33aecef6fa05dcedf45e65385155f07486a514a9777b0d/pyside6_essentials-6.10.3-cp39-abi3-win_amd64.whl",
+      "bytes": 74610897,
+      "sha256": "051a70e2df79cf1c012a208ad82a98e8de23ca7fe3b0f3344d07152d15705b59"
+    },
+    {
+      "kind": "ocr",
+      "name": "rapidocr_onnxruntime-1.4.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ba/12/1e5497183bdbe782dbb91bad1d0d2297dba4d2831b2652657f7517bfc6df/rapidocr_onnxruntime-1.4.4-py3-none-any.whl",
+      "bytes": 14915192,
+      "sha256": "971d7d5f223a7a808662229df1ef69893809d8457d834e6373d3854bc1782cbf"
+    },
+    {
+      "kind": "wheel",
+      "name": "shiboken6-6.10.3-cp39-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/fa/6a/488cf05549e3888dff5424e7713e29e45955c14f2041bf99f3f493b1acc8/shiboken6-6.10.3-cp39-abi3-win_amd64.whl",
+      "bytes": 1222126,
+      "sha256": "38261c88e87a1c32d1302b642b755470d2369c78af3c7d7d9e95d631f79b556c"
+    },
+    {
+      "kind": "face",
+      "name": "face.onnx",
+      "url": "https://raw.githubusercontent.com/Linzaer/Ultra-Light-Fast-Generic-Face-Detector-1MB/master/models/onnx/version-RFB-320.onnx",
+      "bytes": 1270727,
+      "sha256": "34cd7e60aeff28744c657de7a3dc64e872d506741de66987f3426f2b79f88017"
+    },
+    {
+      "kind": "speech",
+      "name": "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2",
+      "bytes": 163002883,
+      "sha256": "7d1efa2138a65b0b488df37f8b89e3d91a60676e416f515b952358d83dfd347e"
+    }
+  ]
+}

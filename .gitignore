@@ -12,6 +12,11 @@ xcuserdata/
 /.work/
 /拾句.app/
 DerivedData/
+/.runtime/
+/dist/
+__pycache__/
+*.py[cod]
+/.venv/
 
 # 本地素材、参考案例和导出结果
 /测试视频/
